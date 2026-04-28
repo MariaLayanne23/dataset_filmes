@@ -3,7 +3,21 @@
 
 Este é um **projeto acadêmico** desenvolvido em Python com o objetivo de aplicar conceitos básicos de Inteligência Artificial na recomendação de filmes.
 
-O sistema é baseado em um **arquivo CSV** contendo informações sobre filmes.
+## 📊 Fonte dos dados
+
+Os dados utilizados neste projeto foram obtidos a partir de um arquivo CSV contendo informações sobre filmes de maior bilheteria entre os anos de **2007 e 2011**.
+
+Fonte original do dataset:
+https://gist.github.com/tiangechen/b68782efa49a16edaf07dc2cdaa855ea
+
+O dataset inclui atributos como:
+- Nome do filme
+- Gênero
+- Estúdio principal
+- Pontuação da audiência
+- Avaliação no Rotten Tomatoes
+- Receita mundial
+- Ano de lançamento
 
 
 ## Funcionalidades
