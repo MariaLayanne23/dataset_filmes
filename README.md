@@ -3,7 +3,7 @@
 
 Este é um **projeto acadêmico** desenvolvido em Python com o objetivo de aplicar conceitos básicos de Inteligência Artificial na recomendação de filmes.
 
-## 📊 Fonte dos dados
+## Fonte dos dados
 
 Os dados utilizados neste projeto foram obtidos a partir de um arquivo CSV contendo informações sobre filmes de maior bilheteria entre os anos de **2007 e 2011**.
 
@@ -40,7 +40,6 @@ Os dados usados para recomendação incluem:
 - Estúdio
 - Ano
 - Avaliação (Rotten Tomatoes)
-
 
 ##  Tecnologias usadas
 
